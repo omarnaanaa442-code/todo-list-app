@@ -74,3 +74,15 @@ function updateCounter() {
   const done = tasks.filter(t => t.done).length;
   document.title = `📝 المهام (${done}/${total})`;
 }
+// fonctionnalite: local storage
+function saveToStorage() {
+  localStorage.setItem('tasks', JSON.stringify(tasks));
+}
+
+function loadFromStorage() {
+  const saved = localStorage.getItem('tasks');
+  if (saved) tasks = JSON.parse(saved);
+  renderTasks();
+}
+
+document.addEventListener('DOMContentLoaded', loadFromStorage);
