@@ -138,4 +138,4 @@
     background: #c0392b;
   }
   /* design: ajout thème sombre */
-h1 { text-shadow: 0 0 20px rgba(233, 69, 96, 0.8); }
+  h1 { text-shadow: 0 0 30px rgba(255, 0, 0, 0.9); }
