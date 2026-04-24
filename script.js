@@ -56,6 +56,10 @@ function toggleDone(id) {
 function deleteTask(id) {
   tasks = tasks.filter(task => task.id !== id);
   renderTasks();
+  {
+    // ... الكود الموجود ...
+    updateCounter(); // زيد هاد السطر فالأخير
+  }
 }
 
 // إضافة بـ Enter
@@ -64,3 +68,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Enter') addTask();
   });
 });
+// fonctionnalite: compteur de tâches
+function updateCounter() {
+  const total = tasks.length;
+  const done = tasks.filter(t => t.done).length;
+  document.title = `📝 المهام (${done}/${total})`;
+}
