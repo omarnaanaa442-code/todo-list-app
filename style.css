@@ -137,3 +137,5 @@
   .btn-delete:hover {
     background: #c0392b;
   }
+  /* design: ajout thème sombre */
+h1 { text-shadow: 0 0 20px rgba(233, 69, 96, 0.8); }
